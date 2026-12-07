@@ -12,6 +12,8 @@ clap = { version = "4.5.21", features = ["derive"] }
 lazy_static = "1"
 regex = "1"
 rayon = "1.10.0"
+# Day 07
+z3 = { version = "0.25.0", features = ["vendored"] }
 
 [dev-dependencies]
 criterion = { version = "0.8", features = ["html_reports"] }
